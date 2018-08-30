@@ -1,5 +1,5 @@
-##repo_p113
-###Project p113 (Lupus in St Lucia). Algorithm repository.
+## repo_p113  
+### Project p113 (Lupus in St Lucia). Algorithm repository  
 
 In this report we document the epidemiology of systemic lupus erythematosus (SLE) in St. Lucia. Data have been collected on 143 people living with SLE and attending Dr. King’s rheumatology clinic in the south of the island from 1995, then in the north (at Tapion Hospital) from 1996, then at Bay Medical Centre from 2004. Patients have been self-referred or referred by health care practitioners across St. Lucia. As the only practice specializing in the treatment of SLE in St. Lucia, this dataset is anecdotally expected to represent near-enumeration of all people living with SLE in St. Lucia.
 
