@@ -1,6 +1,0 @@
-- [Home](https://github.com/UWI-DataGroup/repo_p113/wiki/Home) 
-  - [lupus_lca_preparation.do]
-  - [lupus_lca_regressions.do]
-  - [lupus_lca_graphics.do]
-  - [lupus_lca_graphics_regressions.do]
-  - [lupus_sla_map.do]
