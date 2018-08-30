@@ -8,9 +8,9 @@ For details of each Stata algorithm in this project, see the Table below:
 |DO file|Description|
 |---|---|
 |`lupus_lca_preparation.do`|Data received from Amanda Greenidge. April 30, 2018. Preparing the Excel flatfile for analysis. This `.do` file also contains all tabulations for statistical report|
-|lupus_lca_regressions.do|Regressions. Effect of SEP on (1) Disease Severity and (2) Drug Adherence|
-|lupus_lca_graphics.do|All graphics for statistical report:   
-- FIGURE 1. Numbers of SLE cases by Year of Diagnosis   - FIGURE 2.Numbers of SLE cases by St. Lucia districts|
+|`lupus_lca_regressions.do`|Regressions. Effect of SEP on (1) Disease Severity and (2) Drug Adherence|
+|`lupus_lca_graphics.do`|All graphics for statistical report:<br>   
+- FIGURE 1. Numbers of SLE cases by Year of Diagnosis<br>   - FIGURE 2.Numbers of SLE cases by St. Lucia districts|
 
 
 FIGURE 3. Adherence by SEP (for which we use education).
